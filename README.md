@@ -46,3 +46,4 @@ python3 main.py [flags]
 | `-q` | `--quiet` | Default mode. Suppress full table output, showing only a concise one-line weather string (`☀️ +20°C`). |
 | `-v` | `--verbose` | Increase output verbosity, showing a detailed 3-day ASCII weather forecast table. |
 | `-h` | `--help` | Show the automatically generated help message and exit. |
+| `-l` | `--location` | Manual location selection. |
