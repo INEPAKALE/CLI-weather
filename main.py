@@ -15,14 +15,12 @@ parser.add_argument(
     "-l", "--location", type=str, help="Specify the city for the weather forecast."
 )
 args = parser.parse_args()
-
-
 def main():
     url = "https://wttr.in"
     custom_params = {}
 
     if not args.verbose:
-        custom_params["format"] = "%c %t"
+        custom_params["format"] = "%c %t (%f)"
     if args.location:
         url = f"https://wttr.in/{args.location}"
     else:
@@ -42,3 +40,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
